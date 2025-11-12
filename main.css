@@ -1,0 +1,66 @@
+table {
+    width: 400px;
+    margin: auto;
+    border-collapse: collapse;
+    border-left: solid 2px black;
+    border-right: solid 2px black;
+    border-bottom: solid 2px black;
+}
+
+caption {
+    font-weight: bold;
+    color: white;
+    border-top: solid 2px black;
+    border-left: solid 2px black;
+    border-right: solid 2px black;
+    font-size: x-large;
+    background-color: rgb(42, 78, 133);
+}
+
+thead th {
+    font-weight: lighter;
+}
+
+thead tr {
+    height: 30px;
+    background-color: rgb(131, 180, 236) ;
+}
+
+thead tr:first-child {
+    text-align: left;
+}
+
+tfoot tr {
+    font-weight: bold;
+    border-top: solid 1px black;
+}
+
+tbody td{
+    text-align: right;
+}
+
+thead th {
+    text-align: right;
+}
+
+thead th:first-child {
+    text-align: left;
+}
+
+tbody tr td:first-child {
+    text-align: left;
+}
+
+tfoot td {
+    text-align: right;
+}
+
+tfoot td:first-child {
+    text-align: left;
+}
+
+
+
+tr td:last-child, thead th:last-child {
+    padding-right: 15px;
+}
